@@ -1,4 +1,4 @@
-# FCSC 2025 FCSC Aquarium
+# FCSC 2026 FCSC Aquarium
 
 Le FCSC à ouvert un Aquarium, [visitez-le](https://fcsc-aquarium.fcsc.fr) !
 
